@@ -164,7 +164,7 @@ describe('the plugin is configuration only', () => {
         'plugins/sitewide/.mcp.json',
         'plugins/sitewide/LICENSE',
         'plugins/sitewide/README.md',
-        'plugins/sitewide/icon.svg',
+        'plugins/sitewide/icon.png',
       ].sort(),
     );
   });

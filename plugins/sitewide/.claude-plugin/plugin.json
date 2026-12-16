@@ -8,6 +8,6 @@
   "homepage": "https://github.com/Ale-s-Org/sitewide-plugin",
   "repository": "https://github.com/Ale-s-Org/sitewide-plugin",
   "license": "MIT",
-  "icon": "./icon.svg",
+  "icon": "./icon.png",
   "privacyPolicyUrl": "https://alejandrorioja.com/privacy/"
 }
