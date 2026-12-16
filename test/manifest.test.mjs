@@ -39,7 +39,7 @@ function entries(value, out = []) {
 // Whole-word key forms, so a harmless `keywords` field is not a "secret".
 const SECRET_KEY =
   /^(authorization|auth|token|access_?token|api_?key|apikey|access_?key|key|secret|client_?secret|password|bearer|cookie|credentials?|headers|headershelper|env)$/;
-const SECRET_VALUE = /bearer\s|sw_[a-z0-9]|sk[-_][a-z0-9]{8,}|ghp_|github_pat_|\$\{[^}]*(token|key|secret)/i;
+const SECRET_VALUE = /bearer\s|[a-z]{2,4}_[a-z0-9]{16,}|sk[-_][a-z0-9]{8,}|ghp_|github_pat_|\$\{[^}]*(token|key|secret)/i;
 // Inline component keys that would add a second server or run code.
 const COMPONENT_KEY = /^(mcpservers|hooks|lspservers)$/;
 
@@ -99,7 +99,7 @@ describe('Claude Code plugin manifests', () => {
   });
 
   it('.mcp.json has one remote HTTP server, keyed sitewide, at exactly https://mcp.alejandrorioja.com', () => {
-    // The key sets the tool names (mcp__plugin_sitewide_sitewide__*) that other tooling matches.
+    // The key is part of every tool name Claude Code shows for this server.
     expect(read(FILES.mcp).mcpServers).toEqual({ sitewide: { type: 'http', url: 'https://mcp.alejandrorioja.com' } });
   });
 
@@ -130,7 +130,7 @@ describe('credentialProblems catches what it is meant to', () => {
   it('flags token / api_key fields and token-shaped values', () => {
     expect(mcp({ url: 'https://x.test', token: 'y' })).toEqual(['key "token"']);
     expect(credentialProblems({ api_key: 'y' })).toEqual(['key "api_key"']);
-    expect(credentialProblems({ description: 'use sw_abc123' })).toEqual(['value of "description"']);
+    expect(credentialProblems({ description: 'use tk_abcdef0123456789xyz' })).toEqual(['value of "description"']);
   });
 
   it('flags a token in a URL query string or userinfo, anywhere', () => {

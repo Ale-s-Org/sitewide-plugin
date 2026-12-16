@@ -30,7 +30,7 @@ carry no credential and point at the production connector.
 npm ci
 npm test
 claude plugin validate --strict .
-claude plugin validate --strict plugins/sitewide
+claude plugin validate --strict --profile directory plugins/sitewide
 ```
 
 Every change users should get needs a `version` bump in
