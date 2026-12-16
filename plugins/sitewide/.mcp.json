@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sitewide": {
+      "type": "http",
+      "url": "https://mcp.alejandrorioja.com"
+    }
+  }
+}

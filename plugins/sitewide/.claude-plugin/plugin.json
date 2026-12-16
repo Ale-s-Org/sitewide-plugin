@@ -1,0 +1,13 @@
+{
+  "name": "sitewide",
+  "description": "Connects Claude Code to the hosted SiteWide MCP server (GA4, Search Console, Google Ads, Bing, Ahrefs, a technical-SEO crawler, Core Web Vitals and more). Sign in with your alejandrorioja.com account.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alejandro Rioja"
+  },
+  "homepage": "https://github.com/Ale-s-Org/sitewide-plugin",
+  "repository": "https://github.com/Ale-s-Org/sitewide-plugin",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "privacyPolicyUrl": "https://alejandrorioja.com/privacy/"
+}

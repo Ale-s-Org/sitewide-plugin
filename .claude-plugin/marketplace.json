@@ -1,0 +1,16 @@
+{
+  "name": "sitewide-plugin",
+  "owner": {
+    "name": "Alejandro Rioja"
+  },
+  "metadata": {
+    "description": "SiteWide: marketing and SEO data for sites you own, as a Claude Code plugin."
+  },
+  "plugins": [
+    {
+      "name": "sitewide",
+      "source": "./plugins/sitewide",
+      "description": "Connects Claude Code to the hosted SiteWide MCP server (GA4, Search Console, Google Ads, Bing, Ahrefs, a technical-SEO crawler, Core Web Vitals and more). Sign in with your alejandrorioja.com account."
+    }
+  ]
+}
