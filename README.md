@@ -18,8 +18,13 @@ On a recent Claude Code, one line does both:
 The plugin holds no token. After installing, open `/mcp`, pick `sitewide` and
 sign in with your alejandrorioja.com account (OAuth).
 
-Not on Claude Code? claude.ai, ChatGPT and Cursor can use the connector URL
-`https://mcp.alejandrorioja.com` directly.
+Not on Claude Code?
+
+- **ChatGPT:** open [SiteWide in the plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b2449d77f088191b969daacbda9ca4f)
+  and click Connect.
+- **claude.ai:** open [SiteWide in Claude's directory](https://claude.ai/directory/sitewide) and
+  click Connect.
+- **Cursor and other MCP clients:** add `https://mcp.alejandrorioja.com` as a remote MCP server.
 
 ## Development
 
